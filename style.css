@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; text-align: center; background: #f0f0f0; }
+h1 { color: #333; }
+canvas { border: 2px solid black; margin-top: 10px; background: white; }
+ul { list-style: none; padding: 0; }
+li { margin: 5px; }
